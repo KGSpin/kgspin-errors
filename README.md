@@ -18,6 +18,15 @@ dependencies. Each exception:
 
 ## Install
 
+Most users should install `kgspin`, which brings in this package with kgspin-core:
+
+```bash
+pip install kgspin
+```
+
+Install kgspin-errors on its own only when you have a reason: you need just the exception types, for example in a
+library that raises or catches kgspin errors without running the engine.
+
 ```bash
 pip install kgspin-errors
 ```
