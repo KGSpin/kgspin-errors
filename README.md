@@ -32,6 +32,7 @@ pip install kgspin-errors
 ```
 
 Python 3.10 or later. The package has no runtime dependencies.
+Tested on macOS (Apple silicon); Linux and Windows should work but are not tested end to end.
 
 For development, from a clone:
 
