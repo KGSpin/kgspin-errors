@@ -32,7 +32,7 @@ Pull requests with unsigned commits cannot be merged. To sign off commits you al
 
 ## Setting up
 
-The package installs from source (it is not on PyPI) and has no runtime dependencies. From a clone:
+To use the package, `pip install kgspin-errors`. It has no runtime dependencies. To work on it, from a clone:
 
 ```bash
 python -m venv .venv

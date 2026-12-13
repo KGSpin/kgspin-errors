@@ -18,20 +18,18 @@ dependencies. Each exception:
 
 ## Install
 
-The package is not published on PyPI. Install it from source:
-
 ```bash
-pip install git+https://github.com/kgspin/kgspin-errors@v0.1.0
+pip install kgspin-errors
 ```
 
-Or, from a clone, for development:
+Python 3.10 or later. The package has no runtime dependencies.
+
+For development, from a clone:
 
 ```bash
 pip install -e ".[test]"
 pytest
 ```
-
-Python 3.10 or later.
 
 ## Use
 
@@ -77,13 +75,17 @@ it.
 
 ## Licence
 
-Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) and
-[NOTICE](NOTICE). Copyright 2026 Pireno, LLC.
+Licensed under the Apache License, Version 2.0. See [LICENSE](https://github.com/KGSpin/kgspin-errors/blob/main/LICENSE) and
+[NOTICE](https://github.com/KGSpin/kgspin-errors/blob/main/NOTICE). Copyright 2026 Pireno, LLC.
+
+## Changes
+
+See [CHANGELOG.md](https://github.com/KGSpin/kgspin-errors/blob/main/CHANGELOG.md).
 
 ## Contact
 
 - General questions: info@kgspin.pro
 - Security issues: report privately to security@kgspin.pro (see
-  [SECURITY.md](SECURITY.md)); do not open a public issue.
-- Contributing: see [CONTRIBUTING.md](CONTRIBUTING.md) and
-  [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+  [SECURITY.md](https://github.com/KGSpin/kgspin-errors/blob/main/SECURITY.md)); do not open a public issue.
+- Contributing: see [CONTRIBUTING.md](https://github.com/KGSpin/kgspin-errors/blob/main/CONTRIBUTING.md) and
+  [CODE_OF_CONDUCT.md](https://github.com/KGSpin/kgspin-errors/blob/main/CODE_OF_CONDUCT.md).

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kgspin-errors"
-version = "0.1.0"
+version = "0.1.1"
 description = "Typed exception classes shared by the kgspin packages."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -18,6 +18,12 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
 ]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/KGSpin/kgspin-errors"
+Source = "https://github.com/KGSpin/kgspin-errors"
+Changelog = "https://github.com/KGSpin/kgspin-errors/blob/main/CHANGELOG.md"
+Issues = "https://github.com/KGSpin/kgspin-errors/issues"
 
 [project.optional-dependencies]
 test = ["pytest>=7.4"]

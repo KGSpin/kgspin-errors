@@ -21,13 +21,13 @@ Please give us a reasonable chance to fix the issue before you disclose it.
 
 ## Supported versions
 
-This package is distributed as source from git tags of the form `v<version>`. It is **not published on PyPI**.
-Security fixes are made on the latest tag only; older tags are not patched.
+This package is published on PyPI as `kgspin-errors`; each PyPI release matches a git tag of the form
+`v<version>`. Security fixes are made in the latest release only; older releases are not patched.
 
 | version | supported |
 |---|---|
-| latest `v<version>` tag | yes |
-| older tags | no |
+| latest release | yes |
+| older releases | no |
 | untagged commits | no |
 
 ## Scope
