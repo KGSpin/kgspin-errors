@@ -4,6 +4,17 @@ All notable changes to this project are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [semantic versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- `str()` of an error whose message is not a string (`KGSpinError(None)`) raised `TypeError`; it now renders the
+  message as the builtin `Exception` does.
+
+### Added
+
+- A CI workflow runs the tests on every push to `main` and every pull request.
+
 ## [0.1.1] - 2026-12-12
 
 ### Added

@@ -24,8 +24,10 @@ class KGSpinError(Exception):
         self.context: dict[str, Any] = dict(context) if context else {}
 
     def __str__(self) -> str:
+        # str(), as the builtin Exception does: a message that is not a string (None, a number) still renders, so
+        # logging the error never raises a second one
         if not self.context:
-            return self.message
+            return str(self.message)
         return f"{self.message} | context={self.context!r}"
 
 

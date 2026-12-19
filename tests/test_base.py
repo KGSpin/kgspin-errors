@@ -52,3 +52,10 @@ def test_chaining_with_from_preserves_cause() -> None:
     except PreprocessingError as outer:
         assert outer.__cause__ is inner
         assert outer.context == {"stage": "x"}
+
+
+@pytest.mark.parametrize("message", [None, 42])
+def test_str_renders_a_message_that_is_not_a_string(message) -> None:
+    """str() must never raise: logging an error calls it. Rendered as the builtin Exception renders it."""
+    assert str(KGSpinError(message)) == str(Exception(message))
+    assert str(KGSpinError(message, context={"k": 1})) == f"{message} | context={{'k': 1}}"
